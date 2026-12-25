@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Klere Lakay</title>
+
+    <!-- Bootstrap CSS -->
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">  -->
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"> 
+    
+    <!-- CSS personnalisé -->
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            <i class="bi bi-sun-fill"></i> KLERE LAKAY
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Accueil</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="apropos.html">À propos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="produits.html">Produits</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="projets.html">Projets</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+            <button class="btn btn-outline-light theme-toggle ms-lg-3 mt-3 mt-lg-0" type="button" aria-pressed="false">
+                <i class="bi bi-moon-stars-fill" aria-hidden="true"></i> Mode sombre
+            </button>
+
+            <a href="#formulaire" class="btn btn-solaire ms-lg-3">
+                Écrivez-nous
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- BANNIERE -->
+<section class="contact-hero py-5">
+    <div class="container text-center">
+
+        <h1>Contactez-nous</h1>
+
+        <p>
+            Une question sur nos kits solaires ?
+            Notre équipe est disponible pour vous renseigner.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- INFORMATIONS ET FORMULAIRE -->
+<section class="py-5">
+    <div class="container">
+
+        <div class="row g-5">
+
+            <!-- INFORMATIONS -->
+            <div class="col-lg-5">
+
+                <h2>Restons en contact</h2>
+
+                <p class="text-muted">
+                    Contactez Klere Lakay pour obtenir
+                    plus d'informations sur nos solutions solaires.
+                </p>
+
+                <div class="contact-info mt-4">
+
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="bi bi-telephone-fill"></i>
+                        <div class="ms-3">
+                            <h5>Téléphone</h5>
+                            <p>(509) 4567 2388 </p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="bi bi-envelope-fill"></i>
+                        <div class="ms-3">
+                            <h5>Email</h5>
+                            <p>jorguiomarcelin@email.com</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <div class="ms-3">
+                            <h5>Adresse</h5>
+                            <p>123 Rue de l'Énergie, Port-au-Prince </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <a href="https://wa.me/" target="_blank"
+                   class="btn btn-success mt-3">
+                    <i class="bi bi-whatsapp"></i>
+                    Contacter sur WhatsApp
+                </a>
+
+            </div>
+
+
+            <!-- FORMULAIRE -->
+            <div class="col-lg-7" id="formulaire">
+
+                <div class="contact-form">
+
+                    <h2>Envoyez-nous un message</h2>
+
+                    <form id="contactForm">
+
+                        <div class="mb-3">
+                            <label for="nom" class="form-label">
+                                Nom complet
+                            </label>
+
+                            <input type="text" class="form-control"
+                                id="nom" placeholder="Votre nom" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">
+                                Adresse email
+                            </label>
+
+                            <input type="email" class="form-control"
+                                id="email" placeholder="exemple@email.com" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="telephone" class="form-label">
+                                Téléphone
+                            </label>
+
+                            <input type="tel" class="form-control"
+                                id="telephone" placeholder="Votre numéro">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="sujet" class="form-label">
+                                Sujet
+                            </label>
+
+                            <select class="form-select" id="sujet" required>
+                                <option value="">Choisissez un sujet</option>
+                                <option>Demande d'information</option>
+                                <option>Achat d'un kit solaire</option>
+                                <option>Demande de devis</option>
+                                <option>Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="message" class="form-label">
+                                Votre message
+                            </label>
+
+                            <textarea class="form-control"
+                                id="message" rows="5"
+                                placeholder="Écrivez votre message..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-solaire w-100">
+                            Envoyer le message
+                        </button>
+
+                    </form>
+
+                    <div id="formMessage" class="mt-3"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+<!-- CARTE DE LOCALISATION -->
+<section class="location-section py-5">
+    <div class="container">
+        <div class="text-center mb-4">
+            <h2>Nous trouver</h2>
+            <p class="location-note">Repère général à Port-au-Prince. L’adresse indiquée ci-dessus n’est pas vérifiée sur la carte.</p>
+        </div>
+        <div class="map-frame">
+            <iframe
+                title="Carte de Port-au-Prince, Haïti"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-72.35%2C18.52%2C-72.25%2C18.60&amp;layer=mapnik&amp;marker=18.5944%2C-72.3074"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+        <p class="text-center mt-3 mb-0"><a href="https://www.openstreetmap.org/?mlat=18.5944&amp;mlon=-72.3074#map=13/18.5944/-72.3074" target="_blank" rel="noopener noreferrer">Ouvrir la carte dans OpenStreetMap</a></p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer class="main-footer">
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- IDENTITE -->
+            <div class="col-lg-4 col-md-6">
+                <h3 class="footer-brand">
+                    <i class="bi bi-sun-fill"></i> KLERE LAKAY
+                </h3>
+
+                <p class="footer-description">
+                    Nous proposons des kits solaires complets
+                    pour vous aider à profiter d'une énergie
+                    fiable et adaptée à vos besoins.
+                </p>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="WhatsApp">
+                        <i class="bi bi-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- NAVIGATION -->
+            <div class="col-lg-2 col-md-6">
+                <h5>Navigation</h5>
+
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li><a href="projets.html">Projets</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- SERVICES -->
+            <div class="col-lg-3 col-md-6">
+                <h5>Nos services</h5>
+
+                <ul class="footer-links">
+                    <li>Vente de kits solaires</li>
+                    <li>Conseils énergétiques</li>
+                    <li>Accompagnement client</li>
+                    <li>Solutions résidentielles</li>
+                </ul>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="col-lg-3 col-md-6">
+                <h5>Contactez-nous</h5>
+
+                <ul class="footer-contact">
+                    <li>
+                        <i class="bi bi-telephone-fill"></i>
+                        <span>(509) 4567 2388</span>
+                    </li>
+
+                    <li>
+                        <i class="bi bi-envelope-fill"></i>
+                        <span>jorguiomarcelin@email.com</span>
+                    </li>
+
+                    <li>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <span>123 Rue de l'Énergie, Port-au-Prince</span>
+                    </li>
+                </ul>
+
+                <a href="contact.html" class="btn btn-solaire mt-3">
+                    Nous contacter
+                </a>
+            </div>
+
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 Klere Lakay.
+                Tous droits réservés.
+            </p>
+
+            <p>Votre énergie, notre engagement.</p>
+        </div>
+
+    </div>
+</footer>
+
+
+
+<!-- BOOTSTRAP JS -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> -->
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
